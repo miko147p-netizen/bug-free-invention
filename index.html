@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sugarloom Cakes — Quality for a Reasonable Price</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Sugarloom Cakes — handcrafted cakes and pastries, premium ingredients, friendly prices. Visit us or order support by phone/email.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 class="shop-name">Sugarloom Cakes</h1>
+        <p class="tagline">Artisanal cakes & pastries — premium taste, friendly prices</p>
+      </div>
+
+      <address class="contact" aria-label="Shop address and contact">
+        <p><strong>Address</strong><br> 128 Baker St, Sweetville</p>
+        <p><strong>Contact</strong><br> (555) 321-9876<br><a href="mailto:hello@sugarloom.example">hello@sugarloom.example</a></p>
+      </address>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h2>Deliciously simple. Beautifully crafted.</h2>
+        <p class="lead">We bake classic and contemporary cakes and pastries using high-quality ingredients — the result is premium flavor at reasonable prices. Perfect for celebrations or everyday treats.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#menu">View Menu</a>
+          <a class="btn ghost" href="#reviews">Read Reviews</a>
+        </div>
+
+        <ul class="features-list" aria-hidden="false">
+          <li><strong>Small-batch freshness</strong> — made daily</li>
+          <li><strong>Customizable</strong> — flavors & sizes</li>
+          <li><strong>Transparent pricing</strong> — fair and consistent</li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1542838687-5b0f310f9f96?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f3a7c9b6b0212a5df30f2ef7d7b4c16" alt="Assorted freshly baked cakes and pastries on display">
+      </div>
+    </section>
+
+    <section id="menu" class="menu container">
+      <h3>Our Menu</h3>
+      <p class="section-sub">A selection of signature cakes and pastries. Price ranges shown for common sizes.</p>
+
+      <div class="menu-grid">
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1541592106381-2d8f2d0a2f5a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=0f3b7d16b0f6f1b6c4a6b7a0f8cbb542" alt="Classic vanilla celebration cake">
+          <div class="meta">
+            <h4>Classic Vanilla Cake</h4>
+            <p class="desc">Light vanilla sponge with buttercream finish. Perfect for birthdays.</p>
+            <p class="price">From <strong>$25</strong> (6") — <strong>$70</strong> (10")</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=422e0ac1a2d3c5cbb0b47a39df9a2d6b" alt="Chocolate decadent cake with ganache">
+          <div class="meta">
+            <h4>Decadent Chocolate Cake</h4>
+            <p class="desc">Rich chocolate layers with silky ganache. A chocolate-lover's dream.</p>
+            <p class="price">From <strong>$30</strong> (6") — <strong>$85</strong> (10")</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1512058564366-7a9f43c2c3f1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8e55b9bf9b1c3ee610ae4b3f0c9a3d8e" alt="Fresh fruit tart pastry">
+          <div class="meta">
+            <h4>Seasonal Fruit Tart</h4>
+            <p class="desc">Crisp shell, pastry cream, and the season's best fruit.</p>
+            <p class="price">Single serving <strong>$6</strong> — 9" tart <strong>$40</strong></p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6d2f6b76ad7a8d8a1c6d6ff0557f5a6d" alt="Assorted cupcakes and pastries">
+          <div class="meta">
+            <h4>Assorted Pastries & Cupcakes</h4>
+            <p class="desc">Daily selection — come by to see today's flavors.</p>
+            <p class="price">Cupcakes <strong>$4.50</strong> each — Boxes start <strong>$24</strong></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="why container">
+      <div class="why-inner">
+        <h3>Why Sugarloom?</h3>
+        <p class="section-sub">We stand apart because we prioritize real ingredients and consistent value.</p>
+        <ul class="why-list">
+          <li><strong>Quality ingredients:</strong> real butter, seasonal fruit, and top-tier chocolate.</li>
+          <li><strong>Skilled bakers:</strong> recipes refined and tested.</li>
+          <li><strong>Fair pricing:</strong> no surprise upsells — transparent menu.</li>
+          <li><strong>Friendly service:</strong> in-store pickup and order support.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews container">
+      <h3>Reviews</h3>
+      <p class="section-sub">What customers say — real notes from real events.</p>
+
+      <div class="reviews-grid" id="reviews-list" aria-live="polite">
+        <!-- Reviews will be injected by script -->
+      </div>
+
+      <div class="review-form-wrap">
+        <h4>Leave a review</h4>
+        <form id="review-form" class="review-form" aria-label="Add review">
+          <div class="form-row">
+            <label for="reviewer">Name</label>
+            <input id="reviewer" name="reviewer" type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-row">
+            <label for="rating">Rating</label>
+            <select id="rating" name="rating" required>
+              <option value="">Choose</option>
+              <option value="5">5 — Excellent</option>
+              <option value="4">4 — Great</option>
+              <option value="3">3 — Good</option>
+              <option value="2">2 — Fair</option>
+              <option value="1">1 — Poor</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Review</label>
+            <textarea id="message" name="message" rows="3" placeholder="Share what you loved..." required></textarea>
+          </div>
+          <div class="form-row actions">
+            <button type="submit" class="btn primary">Post Review</button>
+            <button type="button" id="clear-reviews" class="btn ghost">Clear All</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="muted">© <span id="year"></span> Sugarloom Cakes — All rights reserved.</p>
+      </div>
+      <div>
+        <p class="muted">Follow us on Instagram: <a href="#" aria-label="Instagram"> @sugarloomcakes</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
